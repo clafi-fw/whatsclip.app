@@ -34,7 +34,7 @@
 .gallery .toc { position: static; align-self: stretch; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; }
 .gallery .prose { width: 100%; }
 
-/* Outline: keep the download actions beside the expandable feature descriptions. */
+/* Outline: the download actions sit beside a continuous list of features. */
 .outline .head { border-bottom: 1px solid var(--line); }
 .outline-columns {
     display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.4fr);
@@ -44,28 +44,10 @@
 .outline .hero h1 { font-size: clamp(2.2rem, 4vw, 3.3rem); line-height: 1.04; letter-spacing: -.045em; max-width: 15ch; }
 .outline .hero .btns { flex-direction: column; align-items: flex-start; }
 .outline .hero .fine { margin-top: 15px; max-width: 35ch; }
-.outline .feature-group + .feature-group { margin-top: 28px; }
-.outline .feature-group > h2 {
-    margin-bottom: 8px; color: var(--muted);
-    font-size: 14px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
-}
-.feature-detail { border-top: 1px solid var(--line); }
-.feature-detail:last-child { border-bottom: 1px solid var(--line); }
-.feature-detail summary {
-    display: flex; align-items: center; justify-content: space-between; gap: 16px;
-    padding: 14px 0; cursor: pointer; list-style: none;
-}
-.feature-detail summary::-webkit-details-marker { display: none; }
-.feature-detail summary::after {
-    content: ""; flex: none; width: 8px; height: 8px; margin: 0 5px 4px 0;
-    border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg);
-}
-.feature-detail[open] > summary::after { margin-bottom: -4px; transform: rotate(225deg); }
-.feature-detail summary:hover h3 { color: var(--accent); }
-.feature-detail summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.feature-detail summary h3 { font-size: 20px; font-weight: 600; }
+.feature-detail + .feature-detail { border-top: 1px solid var(--line); padding-top: 20px; }
 .feature-detail .panel-head { margin: 0; }
-.feature-detail .panel-head span { margin-top: 0; color: var(--ink); }
+.feature-detail .panel-head h2 { font-size: 20px; }
+.feature-detail .panel-head span { color: var(--ink); }
 .feature-detail p { margin: 6px 0 14px; }
 .feature-detail .scene { margin: 12px auto 22px; max-width: 540px; }
 .feature-detail .color-workflow { padding: 8px 0 22px; }
@@ -83,5 +65,5 @@
 }
 @media (max-width: 560px) {
     .categories { gap: 2px 14px; }
-    .feature-card h3, .feature-detail summary h3 { font-size: 19px; }
+    .feature-card h3, .feature-detail .panel-head h2 { font-size: 19px; }
 }

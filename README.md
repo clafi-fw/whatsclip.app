@@ -27,7 +27,7 @@ A new WhatsClip release needs no change here.
 | --- | --- | --- |
 | [Original](https://whatsclip.app/) | Select a feature in the side tab strip on desktop. | [Original guide](https://whatsclip.app/install.html) |
 | [Gallery](https://whatsclip.app/gallery/) | Browse screenshot cards by category. | [Gallery guide](https://whatsclip.app/gallery/install.html) |
-| [Outline](https://whatsclip.app/outline/) | Expand individual features beside the download controls. | [Outline guide](https://whatsclip.app/outline/install.html) |
+| [Outline](https://whatsclip.app/outline/) | Scroll through every feature in one list beside the download controls. | [Outline guide](https://whatsclip.app/outline/install.html) |
 
 The URL selects the layout. All three use the same translations, screenshots and release data.
 After editing the main HTML pages, run `python tools/render-layouts.py` with

@@ -15,7 +15,7 @@ def element(page, name, class_name=None):
     return tag
 
 
-def home(page, layout):
+def gallery_home(page):
     browser = page.select_one(".fb")
     features = element(page, "div", "features")
     categories = element(page, "nav", "categories")
@@ -42,40 +42,33 @@ def home(page, layout):
             continue
 
         panel = browser.find(id=item["href"][1:])
-        title = panel.select_one("h2")
-        title.name = "h3"
-        header = panel.select_one(".panel-head")
+        panel.select_one("h2").name = "h3"
         del panel["role"]
-        if layout == "gallery":
-            panel["class"] = ["feature-card"]
-            scene = panel.select_one(".scene")
-            if scene:
-                panel.insert(0, scene.extract())
-            items.append(panel.extract())
-        else:
-            panel.name = "details"
-            panel["class"] = ["feature-detail"]
-            if not features.select_one("details"):
-                panel["open"] = ""
-            summary = element(page, "summary")
-            summary.append(title.extract())
-            # Keep each subtitle in the disclosure, alongside its description and screenshot.
-            if not header.find("span"):
-                header.decompose()
-            panel.insert(0, summary)
-            description = panel.find("p", recursive=False)
-            if description:
-                panel.select_one(".scene").insert_before(description.extract())
-            items.append(panel.extract())
+        panel["class"] = ["feature-card"]
+        scene = panel.select_one(".scene")
+        if scene:
+            panel.insert(0, scene.extract())
+        items.append(panel.extract())
 
-    if layout == "gallery":
-        browser.insert_before(categories)
-        browser.replace_with(features)
-    else:
-        columns = element(page, "div", "outline-columns")
-        browser.replace_with(columns)
-        columns.append(page.select_one(".hero").extract())
-        columns.append(features)
+    browser.insert_before(categories)
+    browser.replace_with(features)
+
+
+def outline_home(page):
+    browser = page.select_one(".fb")
+    features = browser.select_one(".fb-stage").extract()
+    features["class"] = ["feature-list"]
+    for panel in features.select(".panel"):
+        del panel["role"]
+        panel["class"] = ["feature-detail"]
+        description = panel.find("p", recursive=False)
+        if description:
+            panel.select_one(".panel-head").insert_after(description.extract())
+
+    columns = element(page, "div", "outline-columns")
+    browser.replace_with(columns)
+    columns.append(page.select_one(".hero").extract())
+    columns.append(features)
 
 
 def render(layout, filename):
@@ -91,9 +84,10 @@ def render(layout, filename):
     page.head.append(page.new_tag("meta", attrs={"name": "robots", "content": "noindex"}))
     if filename == "index.html":
         page.select_one('meta[property="og:url"]')["content"] = f"https://whatsclip.app/{layout}/"
-        home(page, layout)
-        if layout == "outline":
-            page.body.append(page.new_tag("script", src="../assets/outline.js"))
+        if layout == "gallery":
+            gallery_home(page)
+        else:
+            outline_home(page)
     destination = ROOT / layout
     destination.mkdir(exist_ok=True)
     (destination / filename).write_text(str(page), encoding="utf-8", newline="\n")
