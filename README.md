@@ -11,6 +11,13 @@ JavaScript, served by GitHub Pages from the root of `main`; nothing is built.
   clafi-fw/cpp and writes the version, links, sizes and checksums into the pages. The pages as
   written name 0.1.0 and stay that way when GitHub cannot be reached.
 - `assets/illustrations.*` - drawn stand-ins for screenshots; see [shots/README.md](shots/README.md).
+- `assets/language.js` selects the first supported browser language and remembers a manual
+  choice across pages. English is also available directly in the HTML when scripts are disabled.
+- `assets/translations.js` holds the messages for European Portuguese, Spanish, German,
+  French, Russian and Simplified Chinese. Message keys match the HTML's `data-i18n`
+  attributes. In a translated sentence, `{1}` is the first inline element in the English
+  sentence, `{2}` the second. Keep each placeholder when moving a link, filename or version
+  number within a translation.
 
 A new WhatsClip release needs no change here.
 

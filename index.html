@@ -3,12 +3,12 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>WhatsClip - see what is on your clipboard</title>
-    <meta name="description" content="A clipboard viewer done right. Free and open source, for Windows and Linux.">
+    <title data-i18n="homeTitle">WhatsClip - see what is on your clipboard</title>
+    <meta name="description" data-i18n-content="indexDescription" content="A clipboard viewer done right. Free and open source, for Windows and Linux.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://whatsclip.app/">
-    <meta property="og:title" content="WhatsClip - see what is on your clipboard">
-    <meta property="og:description" content="A clipboard viewer done right.">
+    <meta property="og:title" data-i18n-content="homeTitle" content="WhatsClip - see what is on your clipboard">
+    <meta property="og:description" data-i18n-content="lede" content="A clipboard viewer done right.">
     <meta property="og:image" content="https://whatsclip.app/img/icon-256.png">
     <meta name="theme-color" content="#f6f7fa" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#121318" media="(prefers-color-scheme: dark)">
@@ -22,141 +22,154 @@
     <header class="head">
         <a class="brand" href="./"><img src="img/icon-256.png" alt=""><span class="wm">What<span class="s">s</span><span class="c">Clip</span></span></a>
         <nav class="nav">
-            <a href="#download">Download</a>
-            <a href="install.html">Install guide</a>
-            <a class="wide" href="install.html#sources">Sources</a>
+            <a href="#download" data-i18n="download">Download</a>
+            <a href="install.html" data-i18n="installGuide">Install guide</a>
+            <a class="wide" href="install.html#sources" data-i18n="sources">Sources</a>
             <a class="wide" href="https://github.com/clafi-fw/cpp">GitHub</a>
         </nav>
+        <label class="language-picker" hidden>
+            <span data-i18n="language">Language</span>
+            <select id="site-language">
+                <option value="auto" data-i18n="automatic">Browser default</option>
+                <option value="en" lang="en">English</option>
+                <option value="pt-PT" lang="pt-PT">Português</option>
+                <option value="es" lang="es">Español</option>
+                <option value="de" lang="de">Deutsch</option>
+                <option value="fr" lang="fr">Français</option>
+                <option value="ru" lang="ru">Русский</option>
+                <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+            </select>
+        </label>
     </header>
 
     <main>
         <div class="hero">
             <div>
-                <h1>See what is on your clipboard.</h1>
-                <p class="lede">A clipboard viewer done right.</p>
+                <h1 data-i18n="heading">See what is on your clipboard.</h1>
+                <p class="lede" data-i18n="lede">A clipboard viewer done right.</p>
             </div>
             <div>
                 <div class="btns">
                     <a class="btn primary" data-asset="windows" href="https://github.com/clafi-fw/cpp/releases/download/WhatsClip-v0.1.0/WhatsClip-0.1.0-windows-x64.zip">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-                        <span>Download for Windows<small>10 and 11, x64 - zip</small></span>
+                        <span><span data-i18n="downloadWindows">Download for Windows</span><small data-i18n="windowsArchive">10 and 11, x64 - zip</small></span>
                     </a>
                     <a class="btn secondary" data-asset="linux" href="https://github.com/clafi-fw/cpp/releases/download/WhatsClip-v0.1.0/WhatsClip-0.1.0-linux-x86_64.tar.gz">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-                        <span>Download for Linux<small>Wayland, x86-64 - tar.gz</small></span>
+                        <span><span data-i18n="downloadLinux">Download for Linux</span><small>Wayland, x86-64 - tar.gz</small></span>
                     </a>
                 </div>
-                <p class="fine">Version <span data-version>0.1.0</span> - free, zlib licence. Unpack and run; settings stay on your PC only when you allow it.</p>
+                <p class="fine" data-i18n="introVersion">Version <span data-version>0.1.0</span> - free, zlib licence. Unpack and run; settings stay on your PC only when you allow it.</p>
             </div>
         </div>
 
         <div class="fb">
-            <nav class="fb-strip" role="tablist" aria-label="What WhatsClip does">
-                <div class="fb-group">Appearance</div>
-                <a role="tab" href="#dark-mode">Dark mode</a>
-                <a role="tab" href="#any-scale">Any scale</a>
-                <a role="tab" href="#themes">ClaFi themes</a>
-                <div class="fb-group">Text</div>
-                <a role="tab" href="#as-text">Every format as text</a>
-                <a role="tab" href="#syntax">Syntax highlighting</a>
-                <a role="tab" href="#exotic-languages">Exotic languages</a>
-                <div class="fb-group">Pictures &amp; Colors</div>
-                <a role="tab" href="#picture-and-text">Picture and text</a>
-                <a role="tab" href="#pixels">Pixel by pixel</a>
-                <a role="tab" href="#alpha-channel">Alpha channel</a>
-                <a role="tab" href="#color-preview">Adjust colors live</a>
+            <nav class="fb-strip" role="tablist" aria-label="What WhatsClip does" data-i18n-label="features">
+                <div class="fb-group" data-i18n="appearance">Appearance</div>
+                <a role="tab" href="#dark-mode" data-i18n="dark">Dark mode</a>
+                <a role="tab" href="#any-scale" data-i18n="scale">Any scale</a>
+                <a role="tab" href="#themes" data-i18n="themes">ClaFi themes</a>
+                <div class="fb-group" data-i18n="text">Text</div>
+                <a role="tab" href="#as-text" data-i18n="asText">Every format as text</a>
+                <a role="tab" href="#syntax" data-i18n="syntax">Syntax highlighting</a>
+                <a role="tab" href="#exotic-languages" data-i18n="scripts">Exotic languages</a>
+                <div class="fb-group" data-i18n="picturesColors">Pictures &amp; Colors</div>
+                <a role="tab" href="#picture-and-text" data-i18n="pictureText">Picture and text</a>
+                <a role="tab" href="#pixels" data-i18n="pixels">Pixel by pixel</a>
+                <a role="tab" href="#alpha-channel" data-i18n="alpha">Alpha channel</a>
+                <a role="tab" href="#color-preview" data-i18n="colors">Adjust colors live</a>
             </nav>
 
             <div class="fb-stage">
                 <section class="panel" id="dark-mode" role="tabpanel">
-                    <header class="panel-head"><h2>Dark mode</h2><span>Light, dark, or as the system says</span></header>
+                    <header class="panel-head"><h2 data-i18n="dark">Dark mode</h2><span data-i18n="darkSubtitle">Light, dark, or as the system says</span></header>
                     <div class="scene pair">
-                        <img src="shots/dark-mode-light.png" alt="WhatsClip in light, previewing C++ code">
-                        <img src="shots/dark-mode-dark.png" alt="The same clipboard in dark">
+                        <img src="shots/dark-mode-light.png" data-i18n-alt="alt-dark-mode-light" alt="WhatsClip in light, previewing C++ code">
+                        <img src="shots/dark-mode-dark.png" data-i18n-alt="alt-dark-mode-dark" alt="The same clipboard in dark">
                     </div>
-                    <p>WhatsClip comes in light and dark. It follows the system until you pick one in Settings.</p>
+                    <p data-i18n="darkBody">WhatsClip comes in light and dark. It follows the system until you pick one in Settings.</p>
                 </section>
                 <section class="panel" id="any-scale" role="tabpanel">
-                    <header class="panel-head"><h2>Any scale</h2><span>To the size that suits you</span></header>
+                    <header class="panel-head"><h2 data-i18n="scale">Any scale</h2><span data-i18n="scaleSubtitle">To the size that suits you</span></header>
                     <div class="scene scale">
-                        <img src="shots/any-scale-small.png" alt="WhatsClip at a small scale, an HTML format shown as bytes" loading="lazy">
-                        <img src="shots/any-scale-large.png" alt="The same window at a large scale" loading="lazy">
+                        <img src="shots/any-scale-small.png" data-i18n-alt="alt-any-scale-small" alt="WhatsClip at a small scale, an HTML format shown as bytes" loading="lazy">
+                        <img src="shots/any-scale-large.png" data-i18n-alt="alt-any-scale-large" alt="The same window at a large scale" loading="lazy">
                     </div>
-                    <p>Scale the interface as you wish - text, icons and spacing grow together.</p>
+                    <p data-i18n="scaleBody">Scale the interface as you wish - text, icons and spacing grow together.</p>
                 </section>
                 <section class="panel" id="themes" role="tabpanel">
-                    <header class="panel-head"><h2>ClaFi themes</h2><span>Wears the theme you choose</span></header>
+                    <header class="panel-head"><h2 data-i18n="themes">ClaFi themes</h2><span data-i18n="themesSubtitle">Wears the theme you choose</span></header>
                     <div class="scene trio">
-                        <img src="shots/themes-1.png" alt="A picture preview in one ClaFi theme" loading="lazy">
-                        <img src="shots/themes-2.png" alt="The same in another theme" loading="lazy">
-                        <img src="shots/themes-3.png" alt="And in a third" loading="lazy">
+                        <img src="shots/themes-1.png" data-i18n-alt="alt-themes-1" alt="A picture preview in one ClaFi theme" loading="lazy">
+                        <img src="shots/themes-2.png" data-i18n-alt="alt-themes-2" alt="The same in another theme" loading="lazy">
+                        <img src="shots/themes-3.png" data-i18n-alt="alt-themes-3" alt="And in a third" loading="lazy">
                     </div>
-                    <p>WhatsClip wears any ClaFi theme. Make your own in <a data-themes href="https://github.com/clafi-fw/cpp/releases/tag/Themes-v0.1.0">Themes</a>.</p>
+                    <p data-i18n="themesBody">WhatsClip wears any ClaFi theme. Make your own in <a data-themes href="https://github.com/clafi-fw/cpp/releases/tag/Themes-v0.1.0">Themes</a>.</p>
                 </section>
                 <section class="panel" id="as-text" role="tabpanel">
-                    <header class="panel-head"><h2>Every format as text</h2><span>In the encoding you choose</span></header>
+                    <header class="panel-head"><h2 data-i18n="asText">Every format as text</h2><span data-i18n="textSubtitle">In the encoding you choose</span></header>
                     <div class="scene">
-                        <img src="shots/as-text.png" alt="A list of copied files read as UTF-16 text" loading="lazy">
+                        <img src="shots/as-text.png" data-i18n-alt="alt-as-text" alt="A list of copied files read as UTF-16 text" loading="lazy">
                     </div>
-                    <p>Any format on the clipboard can be read as text, in the encoding you choose - HTML fragments, RTF, the private formats of other applications.</p>
+                    <p data-i18n="textBody">Any format on the clipboard can be read as text, in the encoding you choose - HTML fragments, RTF, the private formats of other applications.</p>
                 </section>
                 <section class="panel" id="syntax" role="tabpanel">
-                    <header class="panel-head"><h2>Syntax highlighting</h2><span>For the common languages</span></header>
+                    <header class="panel-head"><h2 data-i18n="syntax">Syntax highlighting</h2><span data-i18n="syntaxSubtitle">For the common languages</span></header>
                     <div class="scene">
-                        <img src="shots/syntax.png" alt="C++ copied from an editor, coloured, the language picker set to C++" loading="lazy">
+                        <img src="shots/syntax.png" data-i18n-alt="alt-syntax" alt="C++ copied from an editor, coloured, the language picker set to C++" loading="lazy">
                     </div>
-                    <p>Code copied from an editor is coloured. The language is detected, and you can pick another.</p>
+                    <p data-i18n="syntaxBody">Code copied from an editor is coloured. The language is detected, and you can pick another.</p>
                 </section>
                 <section class="panel" id="exotic-languages" role="tabpanel">
-                    <header class="panel-head"><h2>Exotic languages</h2><span>Shaped and drawn right</span></header>
+                    <header class="panel-head"><h2 data-i18n="scripts">Exotic languages</h2><span data-i18n="scriptsSubtitle">Shaped and drawn right</span></header>
                     <div class="scene">
-                        <img src="shots/exotic-languages.png" alt="Text in Russian, Greek, Arabic, Hebrew, Hindi, Thai, Georgian, Japanese and Korean" loading="lazy">
+                        <img src="shots/exotic-languages.png" data-i18n-alt="alt-exotic-languages" alt="Text in Russian, Greek, Arabic, Hebrew, Hindi, Thai, Georgian, Japanese and Korean" loading="lazy">
                     </div>
-                    <p>However exotic the language is, its text is shaped and drawn the way it is written.</p>
+                    <p data-i18n="scriptsBody">However exotic the language is, its text is shaped and drawn the way it is written.</p>
                 </section>
                 <section class="panel" id="picture-and-text" role="tabpanel">
-                    <header class="panel-head"><h2>Picture and text</h2><span>Both previews, when both are there</span></header>
+                    <header class="panel-head"><h2 data-i18n="pictureText">Picture and text</h2><span data-i18n="pictureSubtitle">Both previews, when both are there</span></header>
                     <div class="scene">
-                        <img src="shots/picture-and-text.png" alt="A copy from a spreadsheet, previewed as a picture and as text" loading="lazy">
+                        <img src="shots/picture-and-text.png" data-i18n-alt="alt-picture-and-text" alt="A copy from a spreadsheet, previewed as a picture and as text" loading="lazy">
                     </div>
-                    <p>Copy a picture together with its text and WhatsClip previews both - the picture and the text, a tab each.</p>
+                    <p data-i18n="pictureBody">Copy a picture together with its text and WhatsClip previews both - the picture and the text, a tab each.</p>
                 </section>
                 <section class="panel" id="pixels" role="tabpanel">
-                    <header class="panel-head"><h2>Pixel by pixel</h2><span>Zoom in and read any pixel</span></header>
+                    <header class="panel-head"><h2 data-i18n="pixels">Pixel by pixel</h2><span data-i18n="pixelsSubtitle">Zoom in and read any pixel</span></header>
                     <div class="scene">
-                        <img src="shots/pixels.png" alt="A picture zoomed in to single pixels, the colour under the cursor read out" loading="lazy">
+                        <img src="shots/pixels.png" data-i18n-alt="alt-pixels" alt="A picture zoomed in to single pixels, the colour under the cursor read out" loading="lazy">
                     </div>
-                    <p>Zoom in and select a pixel to read its color. Use the arrow beside the value to choose how the color is written.</p>
+                    <p data-i18n="pixelsBody">Zoom in and select a pixel to read its color. Use the arrow beside the value to choose how the color is written.</p>
                 </section>
                 <section class="panel" id="alpha-channel" role="tabpanel">
-                    <header class="panel-head"><h2>Alpha channel</h2><span>Transparency read right</span></header>
+                    <header class="panel-head"><h2 data-i18n="alpha">Alpha channel</h2><span data-i18n="alphaSubtitle">Transparency read right</span></header>
                     <div class="scene">
-                        <img src="shots/alpha-channel.png" alt="A translucent picture over the checkerboard" loading="lazy">
+                        <img src="shots/alpha-channel.png" data-i18n-alt="alt-alpha-channel" alt="A translucent picture over the checkerboard" loading="lazy">
                     </div>
-                    <p>Pictures with an alpha channel keep their transparency.</p>
+                    <p data-i18n="alphaBody">Pictures with an alpha channel keep their transparency.</p>
                 </section>
                 <section class="panel" id="color-preview" role="tabpanel">
-                    <header class="panel-head"><h2>Adjust colors live</h2></header>
+                    <header class="panel-head"><h2 data-i18n="colors">Adjust colors live</h2></header>
                     <div class="color-workflow">
                         <div class="color-inputs">
                             <figure>
-                                <figcaption>Copy a value from code</figcaption>
+                                <figcaption data-i18n="copyColor">Copy a value from code</figcaption>
                                 <code class="color-line"><i class="source-swatch" aria-hidden="true"></i>color: <b>#D4691A</b>;</code>
                             </figure>
-                            <span class="color-or">or</span>
+                            <span class="color-or" data-i18n="or">or</span>
                             <figure>
-                                <figcaption>Pick a pixel from a screenshot</figcaption>
+                                <figcaption data-i18n="pickPixel">Pick a pixel from a screenshot</figcaption>
                                 <div class="color-screen">
-                                    <img src="shots/color-to-code-screen.png" width="450" height="144" alt="The sampled pixel on the orange l in the WhatsClip logo" loading="lazy">
+                                    <img src="shots/color-to-code-screen.png" width="450" height="144" data-i18n-alt="alt-color-to-code-screen" alt="The sampled pixel on the orange l in the WhatsClip logo" loading="lazy">
                                 </div>
                             </figure>
                         </div>
                         <figure class="color-tune">
-                            <figcaption>Tune in WhatsClip</figcaption>
-                            <img src="shots/color-to-code-editor.png" width="1054" height="687" alt="The original orange on the edited pink swatch, with the Lightness slider at 53%, Opacity at 80%, and #DA218FCC beside Copy" loading="lazy">
+                            <figcaption data-i18n="tuneColor">Tune in WhatsClip</figcaption>
+                            <img src="shots/color-to-code-editor.png" width="1054" height="687" data-i18n-alt="alt-color-to-code-editor" alt="The original orange on the edited pink swatch, with the Lightness slider at 53%, Opacity at 80%, and #DA218FCC beside Copy" loading="lazy">
                         </figure>
                         <figure class="color-paste">
-                            <figcaption>Paste back into code or a graphics application</figcaption>
+                            <figcaption data-i18n="pasteColor">Paste back into code or a graphics application</figcaption>
                             <code class="color-line"><i class="result-swatch" aria-hidden="true"></i>color: <b>#DA218FCC</b>;</code>
                         </figure>
                     </div>
@@ -168,22 +181,22 @@
             <div class="downloads">
                 <div class="dlcard">
                     <h2>Windows</h2>
-                    <p class="req">Windows 10 and 11, 64-bit.</p>
+                    <p class="req" data-i18n="windowsRequirement">Windows 10 and 11, 64-bit.</p>
                     <a class="btn primary" data-asset="windows" href="https://github.com/clafi-fw/cpp/releases/download/WhatsClip-v0.1.0/WhatsClip-0.1.0-windows-x64.zip">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-                        <span>Download<small><span data-asset-name="windows">WhatsClip-0.1.0-windows-x64.zip</span> <span data-asset-size="windows"></span></small></span>
+                        <span><span data-i18n="download">Download</span><small><span data-asset-name="windows">WhatsClip-0.1.0-windows-x64.zip</span> <span data-asset-size="windows"></span></small></span>
                     </a>
                 </div>
                 <div class="dlcard">
                     <h2>Linux</h2>
-                    <p class="req">A Wayland session, glibc 2.35 or newer, x86-64 with AVX2 and FMA. <a href="https://github.com/clafi-fw/cpp/blob/main/.github/release/Supported-Distros.md">Supported distributions</a></p>
+                    <p class="req" data-i18n="linuxRequirement">A Wayland session, glibc 2.35 or newer, x86-64 with AVX2 and FMA. <a href="https://github.com/clafi-fw/cpp/blob/main/.github/release/Supported-Distros.md" data-i18n="distros">Supported distributions</a></p>
                     <a class="btn secondary" data-asset="linux" href="https://github.com/clafi-fw/cpp/releases/download/WhatsClip-v0.1.0/WhatsClip-0.1.0-linux-x86_64.tar.gz">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-                        <span>Download<small><span data-asset-name="linux">WhatsClip-0.1.0-linux-x86_64.tar.gz</span> <span data-asset-size="linux"></span></small></span>
+                        <span><span data-i18n="download">Download</span><small><span data-asset-name="linux">WhatsClip-0.1.0-linux-x86_64.tar.gz</span> <span data-asset-size="linux"></span></small></span>
                     </a>
                 </div>
             </div>
-            <p class="fine">Version <span data-version>0.1.0</span>, released <span data-date>2 October 2026</span> - <a data-release-page href="https://github.com/clafi-fw/cpp/releases/tag/WhatsClip-v0.1.0">release notes</a> - <a href="install.html#check">check the download</a></p>
+            <p class="fine" data-i18n="releaseLine">Version <span data-version>0.1.0</span>, released <span data-date="2026-10-02">2 October 2026</span> - <a data-release-page href="https://github.com/clafi-fw/cpp/releases/tag/WhatsClip-v0.1.0" data-i18n="releaseNotes">release notes</a> - <a href="install.html#check" data-i18n="verifyLink">check the download</a></p>
         </section>
     </main>
 </div>
@@ -192,12 +205,14 @@
     <div class="wrap">
         <span><span class="wm">What<span class="s">s</span><span class="c">Clip</span></span> <span data-version>0.1.0</span></span>
         <span class="grow"></span>
-        <span>Built with <a href="https://github.com/clafi-fw/cpp">ClaFi - Clarity First the Framework</a></span>
-        <a href="https://github.com/clafi-fw/cpp/blob/main/LICENSE">zlib licence</a>
+        <span data-i18n="builtWith">Built with <a href="https://github.com/clafi-fw/cpp">ClaFi - Clarity First the Framework</a></span>
+        <a href="https://github.com/clafi-fw/cpp/blob/main/LICENSE" data-i18n="licence">zlib licence</a>
         <span>&copy; 2026 Oleg Zhukov</span>
     </div>
 </footer>
 
+<script src="assets/translations.js"></script>
+<script src="assets/language.js"></script>
 <script src="assets/site.js"></script>
 </body>
 </html>

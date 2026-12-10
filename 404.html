@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Page not found - WhatsClip</title>
+    <title data-i18n="missingTitle">Page not found - WhatsClip</title>
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="stylesheet" href="/assets/site.css">
 </head>
@@ -12,14 +12,29 @@
     <header class="head">
         <a class="brand" href="/"><img src="/img/icon-256.png" alt=""><span class="wm">What<span class="s">s</span><span class="c">Clip</span></span></a>
         <nav class="nav">
-            <a href="/#download">Download</a>
-            <a href="/install.html">Install guide</a>
+            <a href="/#download" data-i18n="download">Download</a>
+            <a href="/install.html" data-i18n="installGuide">Install guide</a>
         </nav>
+        <label class="language-picker" hidden>
+            <span data-i18n="language">Language</span>
+            <select id="site-language">
+                <option value="auto" data-i18n="automatic">Browser default</option>
+                <option value="en" lang="en">English</option>
+                <option value="pt-PT" lang="pt-PT">Português</option>
+                <option value="es" lang="es">Español</option>
+                <option value="de" lang="de">Deutsch</option>
+                <option value="fr" lang="fr">Français</option>
+                <option value="ru" lang="ru">Русский</option>
+                <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+            </select>
+        </label>
     </header>
     <main class="prose" style="padding:60px 0">
-        <h1>Page not found</h1>
-        <p>The <a href="/">start page</a> has everything the site holds.</p>
+        <h1 data-i18n="missing">Page not found</h1>
+        <p data-i18n="missingBody">The <a href="/" data-i18n="homeLink">start page</a> has everything the site holds.</p>
     </main>
 </div>
+<script src="/assets/translations.js"></script>
+<script src="/assets/language.js"></script>
 </body>
 </html>

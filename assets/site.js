@@ -58,14 +58,28 @@
         return best;
     }
 
-    const megabytes = bytes => `${(bytes / 1048576).toFixed(1)} MB`;
-    const longDate = iso => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
     const each = (selector, apply) => document.querySelectorAll(selector).forEach(apply);
+
+    function formatReleaseDetails() {
+        const lang = document.documentElement.lang;
+        const locale = lang === "en" ? "en-GB" : lang;
+        const date = new Intl.DateTimeFormat(locale, {
+            day: "numeric", month: "long", year: "numeric", timeZone: "UTC"
+        });
+        const size = new Intl.NumberFormat(locale, {
+            style: "unit", unit: "megabyte", minimumFractionDigits: 1, maximumFractionDigits: 1
+        });
+        each("[data-date]", e => e.textContent = date.format(new Date(e.dataset.date)));
+        each("[data-bytes]", e => e.textContent = `- ${size.format(Number(e.dataset.bytes) / 1000000)}`);
+    }
+
+    formatReleaseDetails();
+    document.addEventListener("whatscliplanguagechange", formatReleaseDetails);
 
     function showWhatsClip(release) {
         const version = versionOf(release, "WhatsClip").join(".");
         each("[data-version]", e => e.textContent = version);
-        each("[data-date]", e => e.textContent = longDate(release.date));
+        each("[data-date]", e => e.dataset.date = release.date);
         each("a[data-release-page]", e => e.href = release.page);
 
         const kinds = { windows: "-windows-x64.zip", linux: "-linux-x86_64.tar.gz" };
@@ -75,10 +89,11 @@
                 continue;
             each(`a[data-asset="${kind}"]`, e => e.href = asset.url);
             each(`[data-asset-name="${kind}"]`, e => e.textContent = asset.name);
-            each(`[data-asset-size="${kind}"]`, e => e.textContent = `- ${megabytes(asset.size)}`);
+            each(`[data-asset-size="${kind}"]`, e => e.dataset.bytes = asset.size);
             if (asset.digest.startsWith("sha256:"))
                 each(`[data-asset-digest="${kind}"]`, e => e.innerHTML = `<code>${asset.digest.slice(7)}</code>`);
         }
+        formatReleaseDetails();
     }
 
     function showThemes(release) {
