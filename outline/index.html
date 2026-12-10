@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+
+<html class="outline" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title data-i18n="homeTitle">WhatsClip - see what is on your clipboard</title>
+<meta content="A clipboard viewer done right. Free and open source, for Windows and Linux." data-i18n-content="indexDescription" name="description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://whatsclip.app/outline/" property="og:url"/>
+<meta content="WhatsClip - see what is on your clipboard" data-i18n-content="homeTitle" property="og:title"/>
+<meta content="A clipboard viewer done right." data-i18n-content="lede" property="og:description"/>
+<meta content="https://whatsclip.app/img/icon-256.png" property="og:image"/>
+<meta content="#f6f7fa" media="(prefers-color-scheme: light)" name="theme-color"/>
+<meta content="#121318" media="(prefers-color-scheme: dark)" name="theme-color"/>
+<link href="../favicon.ico" rel="icon" sizes="any"/>
+<link href="../img/icon-256.png" rel="icon" type="image/png"/>
+<link href="../img/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../assets/site.css" rel="stylesheet"/>
+<link href="../assets/field-layouts.css" rel="stylesheet"/><meta content="noindex" name="robots"/></head>
+<body>
+<div class="wrap">
+<header class="head">
+<a class="brand" href="./"><img alt="" src="../img/icon-256.png"/><span class="wm">What<span class="s">s</span><span class="c">Clip</span></span></a>
+<nav class="nav">
+<a data-i18n="download" href="#download">Download</a>
+<a data-i18n="installGuide" href="install.html">Install guide</a>
+<a class="wide" data-i18n="sources" href="install.html#sources">Sources</a>
+<a class="wide" href="https://github.com/clafi-fw/cpp">GitHub</a>
+</nav>
+<label class="language-picker" hidden="">
+<span data-i18n="language">Language</span>
+<select id="site-language">
+<option data-i18n="automatic" value="auto">Browser default</option>
+<option lang="en" value="en">English</option>
+<option lang="pt-PT" value="pt-PT">Português</option>
+<option lang="es" value="es">Español</option>
+<option lang="de" value="de">Deutsch</option>
+<option lang="fr" value="fr">Français</option>
+<option lang="ru" value="ru">Русский</option>
+<option lang="zh-Hans" value="zh-Hans">简体中文</option>
+</select>
+</label>
+</header>
+<main>
+
+<div class="outline-columns"><div class="hero">
+<div>
+<h1 data-i18n="heading">See what is on your clipboard.</h1>
+<p class="lede" data-i18n="lede">A clipboard viewer done right.</p>
+</div>
+<div>
+<div class="btns">
+<a class="btn primary" data-asset="windows" href="https://github.com/clafi-fw/cpp/releases/download/WhatsClip-v0.1.0/WhatsClip-0.1.0-windows-x64.zip">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>
+<span><span data-i18n="downloadWindows">Download for Windows</span><small data-i18n="windowsArchive">10 and 11, x64 - zip</small></span>
+</a>
+<a class="btn secondary" data-asset="linux" href="https://github.com/clafi-fw/cpp/releases/download/WhatsClip-v0.1.0/WhatsClip-0.1.0-linux-x86_64.tar.gz">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>
+<span><span data-i18n="downloadLinux">Download for Linux</span><small>Wayland, x86-64 - tar.gz</small></span>
+</a>
+</div>
+<p class="fine" data-i18n="introVersion">Version <span data-version="">0.1.0</span> - free, zlib licence. Unpack and run; settings stay on your PC only when you allow it.</p>
+</div>
+</div><div class="features"><section class="feature-group" id="group-appearance"><h2 data-i18n="appearance">Appearance</h2><div class="feature-list"><details class="feature-detail" id="dark-mode" open=""><summary><h3 data-i18n="dark">Dark mode</h3></summary>
+<header class="panel-head"><span data-i18n="darkSubtitle">Light, dark, or as the system says</span></header>
+<p data-i18n="darkBody">WhatsClip comes in light and dark. It follows the system until you pick one in Settings.</p><div class="scene pair">
+<img alt="WhatsClip in light, previewing C++ code" data-i18n-alt="alt-dark-mode-light" src="../shots/dark-mode-light.png"/>
+<img alt="The same clipboard in dark" data-i18n-alt="alt-dark-mode-dark" src="../shots/dark-mode-dark.png"/>
+</div>
+
+</details><details class="feature-detail" id="any-scale"><summary><h3 data-i18n="scale">Any scale</h3></summary>
+<header class="panel-head"><span data-i18n="scaleSubtitle">To the size that suits you</span></header>
+<p data-i18n="scaleBody">Scale the interface as you wish - text, icons and spacing grow together.</p><div class="scene scale">
+<img alt="WhatsClip at a small scale, an HTML format shown as bytes" data-i18n-alt="alt-any-scale-small" loading="lazy" src="../shots/any-scale-small.png"/>
+<img alt="The same window at a large scale" data-i18n-alt="alt-any-scale-large" loading="lazy" src="../shots/any-scale-large.png"/>
+</div>
+
+</details><details class="feature-detail" id="themes"><summary><h3 data-i18n="themes">ClaFi themes</h3></summary>
+<header class="panel-head"><span data-i18n="themesSubtitle">Wears the theme you choose</span></header>
+<p data-i18n="themesBody">WhatsClip wears any ClaFi theme. Make your own in <a data-themes="" href="https://github.com/clafi-fw/cpp/releases/tag/Themes-v0.1.0">Themes</a>.</p><div class="scene trio">
+<img alt="A picture preview in one ClaFi theme" data-i18n-alt="alt-themes-1" loading="lazy" src="../shots/themes-1.png"/>
+<img alt="The same in another theme" data-i18n-alt="alt-themes-2" loading="lazy" src="../shots/themes-2.png"/>
+<img alt="And in a third" data-i18n-alt="alt-themes-3" loading="lazy" src="../shots/themes-3.png"/>
+</div>
+
+</details></div></section><section class="feature-group" id="group-text"><h2 data-i18n="text">Text</h2><div class="feature-list"><details class="feature-detail" id="as-text"><summary><h3 data-i18n="asText">Every format as text</h3></summary>
+<header class="panel-head"><span data-i18n="textSubtitle">In the encoding you choose</span></header>
+<p data-i18n="textBody">Any format on the clipboard can be read as text, in the encoding you choose - HTML fragments, RTF, the private formats of other applications.</p><div class="scene">
+<img alt="A list of copied files read as UTF-16 text" data-i18n-alt="alt-as-text" loading="lazy" src="../shots/as-text.png"/>
+</div>
+
+</details><details class="feature-detail" id="syntax"><summary><h3 data-i18n="syntax">Syntax highlighting</h3></summary>
+<header class="panel-head"><span data-i18n="syntaxSubtitle">For the common languages</span></header>
+<p data-i18n="syntaxBody">Code copied from an editor is coloured. The language is detected, and you can pick another.</p><div class="scene">
+<img alt="C++ copied from an editor, coloured, the language picker set to C++" data-i18n-alt="alt-syntax" loading="lazy" src="../shots/syntax.png"/>
+</div>
+
+</details><details class="feature-detail" id="exotic-languages"><summary><h3 data-i18n="scripts">Exotic languages</h3></summary>
+<header class="panel-head"><span data-i18n="scriptsSubtitle">Shaped and drawn right</span></header>
+<p data-i18n="scriptsBody">However exotic the language is, its text is shaped and drawn the way it is written.</p><div class="scene">
+<img alt="Text in Russian, Greek, Arabic, Hebrew, Hindi, Thai, Georgian, Japanese and Korean" data-i18n-alt="alt-exotic-languages" loading="lazy" src="../shots/exotic-languages.png"/>
+</div>
+
+</details></div></section><section class="feature-group" id="group-picturescolors"><h2 data-i18n="picturesColors">Pictures &amp; Colors</h2><div class="feature-list"><details class="feature-detail" id="picture-and-text"><summary><h3 data-i18n="pictureText">Picture and text</h3></summary>
+<header class="panel-head"><span data-i18n="pictureSubtitle">Both previews, when both are there</span></header>
+<p data-i18n="pictureBody">Copy a picture together with its text and WhatsClip previews both - the picture and the text, a tab each.</p><div class="scene">
+<img alt="A copy from a spreadsheet, previewed as a picture and as text" data-i18n-alt="alt-picture-and-text" loading="lazy" src="../shots/picture-and-text.png"/>
+</div>
+
+</details><details class="feature-detail" id="pixels"><summary><h3 data-i18n="pixels">Pixel by pixel</h3></summary>
+<header class="panel-head"><span data-i18n="pixelsSubtitle">Zoom in and read any pixel</span></header>
+<p data-i18n="pixelsBody">Zoom in and select a pixel to read its color. Use the arrow beside the value to choose how the color is written.</p><div class="scene">
+<img alt="A picture zoomed in to single pixels, the colour under the cursor read out" data-i18n-alt="alt-pixels" loading="lazy" src="../shots/pixels.png"/>
+</div>
+
+</details><details class="feature-detail" id="alpha-channel"><summary><h3 data-i18n="alpha">Alpha channel</h3></summary>
+<header class="panel-head"><span data-i18n="alphaSubtitle">Transparency read right</span></header>
+<p data-i18n="alphaBody">Pictures with an alpha channel keep their transparency.</p><div class="scene">
+<img alt="A translucent picture over the checkerboard" data-i18n-alt="alt-alpha-channel" loading="lazy" src="../shots/alpha-channel.png"/>
+</div>
+
+</details><details class="feature-detail" id="color-preview"><summary><h3 data-i18n="colors">Adjust colors live</h3></summary>
+
+<div class="color-workflow">
+<div class="color-inputs">
+<figure>
+<figcaption data-i18n="copyColor">Copy a value from code</figcaption>
+<code class="color-line"><i aria-hidden="true" class="source-swatch"></i>color: <b>#D4691A</b>;</code>
+</figure>
+<span class="color-or" data-i18n="or">or</span>
+<figure>
+<figcaption data-i18n="pickPixel">Pick a pixel from a screenshot</figcaption>
+<div class="color-screen">
+<img alt="The sampled pixel on the orange l in the WhatsClip logo" data-i18n-alt="alt-color-to-code-screen" height="144" loading="lazy" src="../shots/color-to-code-screen.png" width="450"/>
+</div>
+</figure>
+</div>
+<figure class="color-tune">
+<figcaption data-i18n="tuneColor">Tune in WhatsClip</figcaption>
+<img alt="The original orange on the edited pink swatch, with the Lightness slider at 53%, Opacity at 80%, and #DA218FCC beside Copy" data-i18n-alt="alt-color-to-code-editor" height="687" loading="lazy" src="../shots/color-to-code-editor.png" width="1054"/>
+</figure>
+<figure class="color-paste">
+<figcaption data-i18n="pasteColor">Paste back into code or a graphics application</figcaption>
+<code class="color-line"><i aria-hidden="true" class="result-swatch"></i>color: <b>#DA218FCC</b>;</code>
+</figure>
+</div>
+</details></div></section></div></div>
+<section id="download">
+<div class="downloads">
+<div class="dlcard">
+<h2>Windows</h2>
+<p class="req" data-i18n="windowsRequirement">Windows 10 and 11, 64-bit.</p>
+<a class="btn primary" data-asset="windows" href="https://github.com/clafi-fw/cpp/releases/download/WhatsClip-v0.1.0/WhatsClip-0.1.0-windows-x64.zip">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>
+<span><span data-i18n="download">Download</span><small><span data-asset-name="windows">WhatsClip-0.1.0-windows-x64.zip</span> <span data-asset-size="windows"></span></small></span>
+</a>
+</div>
+<div class="dlcard">
+<h2>Linux</h2>
+<p class="req" data-i18n="linuxRequirement">A Wayland session, glibc 2.35 or newer, x86-64 with AVX2 and FMA. <a data-i18n="distros" href="https://github.com/clafi-fw/cpp/blob/main/.github/release/Supported-Distros.md">Supported distributions</a></p>
+<a class="btn secondary" data-asset="linux" href="https://github.com/clafi-fw/cpp/releases/download/WhatsClip-v0.1.0/WhatsClip-0.1.0-linux-x86_64.tar.gz">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>
+<span><span data-i18n="download">Download</span><small><span data-asset-name="linux">WhatsClip-0.1.0-linux-x86_64.tar.gz</span> <span data-asset-size="linux"></span></small></span>
+</a>
+</div>
+</div>
+<p class="fine" data-i18n="releaseLine">Version <span data-version="">0.1.0</span>, released <span data-date="2026-10-02">2 October 2026</span> - <a data-i18n="releaseNotes" data-release-page="" href="https://github.com/clafi-fw/cpp/releases/tag/WhatsClip-v0.1.0">release notes</a> - <a data-i18n="verifyLink" href="install.html#check">check the download</a></p>
+</section>
+</main>
+</div>
+<footer class="foot">
+<div class="wrap">
+<span><span class="wm">What<span class="s">s</span><span class="c">Clip</span></span> <span data-version="">0.1.0</span></span>
+<span class="grow"></span>
+<span data-i18n="builtWith">Built with <a href="https://github.com/clafi-fw/cpp">ClaFi - Clarity First the Framework</a></span>
+<a data-i18n="licence" href="https://github.com/clafi-fw/cpp/blob/main/LICENSE">zlib licence</a>
+<span>© 2026 Oleg Zhukov</span>
+</div>
+</footer>
+<script src="../assets/translations.js"></script>
+<script src="../assets/language.js"></script>
+<script src="../assets/site.js"></script>
+<script src="../assets/outline.js"></script></body>
+</html>
