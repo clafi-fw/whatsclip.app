@@ -56,7 +56,6 @@
                 <a role="tab" href="#dark-mode">Dark mode</a>
                 <a role="tab" href="#any-scale">Any scale</a>
                 <a role="tab" href="#themes">ClaFi themes</a>
-                <a role="tab" href="#sidebar-width">Resize the sidebar</a>
                 <div class="fb-group">Text</div>
                 <a role="tab" href="#as-text">Every format as text</a>
                 <a role="tab" href="#syntax">Syntax highlighting</a>
@@ -65,10 +64,7 @@
                 <a role="tab" href="#picture-and-text">Picture and text</a>
                 <a role="tab" href="#pixels">Pixel by pixel</a>
                 <a role="tab" href="#alpha-channel">Alpha channel</a>
-                <a role="tab" href="#edit-pixel-color">Edit a pixel color</a>
-                <a role="tab" href="#color-preview">Color preview</a>
-                <a role="tab" href="#copy-color">Copy a color</a>
-                <a role="tab" href="#color-formats">Color formats</a>
+                <a role="tab" href="#color-preview">Tune a color for code</a>
             </nav>
 
             <div class="fb-stage">
@@ -96,14 +92,6 @@
                         <img src="shots/themes-3.png" alt="And in a third" loading="lazy">
                     </div>
                     <p>WhatsClip wears any ClaFi theme. Make your own in <a data-themes href="https://github.com/clafi-fw/cpp/releases/tag/Themes-v0.1.0">Themes</a>.</p>
-                </section>
-                <section class="panel" id="sidebar-width" role="tabpanel">
-                    <header class="panel-head"><h2>Resize the sidebar</h2></header>
-                    <div class="scene pair">
-                        <img src="shots/sidebar-narrow.png" alt="The clipboard format list narrowed to leave more room for the picture" loading="lazy">
-                        <img src="shots/sidebar-wide.png" alt="The same clipboard with the sidebar widened to show the full format names" loading="lazy">
-                    </div>
-                    <p>Drag the right edge of the format list to change its width, or double-click the edge to fit the names. Turn on <strong>Save settings on this PC</strong> to keep that width the next time you open WhatsClip.</p>
                 </section>
                 <section class="panel" id="as-text" role="tabpanel">
                     <header class="panel-head"><h2>Every format as text</h2><span>In the encoding you choose</span></header>
@@ -147,33 +135,32 @@
                     </div>
                     <p>Pictures with an alpha channel keep their transparency.</p>
                 </section>
-                <section class="panel" id="edit-pixel-color" role="tabpanel">
-                    <header class="panel-head"><h2>Edit a pixel color</h2></header>
-                    <div class="scene">
-                        <img src="shots/edit-pixel-color.png" alt="The Edit color dialog open over a selected pixel in Picture preview" loading="lazy">
-                    </div>
-                    <p>Double-click a pixel in Picture preview to open <strong>Edit color</strong>. Adjust its color and opacity, then choose <strong>Copy</strong> to put the edited color on the clipboard.</p>
-                </section>
                 <section class="panel" id="color-preview" role="tabpanel">
-                    <header class="panel-head"><h2>Color preview</h2></header>
-                    <div class="scene">
-                        <img src="shots/color-preview.png" alt="Color preview showing a translucent teal swatch, four sliders, and its CSS value beside Copy" loading="lazy">
+                    <header class="panel-head"><h2>Tune a color for code</h2></header>
+                    <div class="color-workflow">
+                        <div class="color-inputs">
+                            <figure>
+                                <figcaption>Copy a value from code</figcaption>
+                                <code class="color-line"><i class="source-swatch" aria-hidden="true"></i>color: <b>#D4691A</b>;</code>
+                            </figure>
+                            <span class="color-or">or</span>
+                            <figure>
+                                <figcaption>Pick a pixel from a screenshot</figcaption>
+                                <div class="color-screen">
+                                    <img src="shots/color-to-code-screen.png" width="450" height="144" alt="The sampled pixel on the orange l in the WhatsClip logo" loading="lazy">
+                                </div>
+                            </figure>
+                        </div>
+                        <figure class="color-tune">
+                            <figcaption>Tune in Color preview</figcaption>
+                            <img src="shots/color-to-code-editor.png" width="1054" height="687" alt="The original orange on the edited pink swatch, with the Lightness slider at 53%, Opacity at 80%, and #DA218FCC beside Copy" loading="lazy">
+                        </figure>
+                        <figure class="color-paste">
+                            <figcaption>Paste back into code</figcaption>
+                            <code class="color-line"><i class="result-swatch" aria-hidden="true"></i>color: <b>#DA218FCC</b>;</code>
+                        </figure>
                     </div>
-                    <p>Copy a color and open Color preview. WhatsClip reads ClaFi HSL first, then ClaFi RGB, then text in the selected format. The value beside <strong>Copy</strong> updates as you move the Hue, Saturation, Lightness, or Opacity slider.</p>
-                </section>
-                <section class="panel" id="copy-color" role="tabpanel">
-                    <header class="panel-head"><h2>Copy a color</h2></header>
-                    <div class="scene">
-                        <img src="shots/copy-color.png" alt="Picture preview showing the copied 32 by 32 pixel teal swatch, with Color and Text previews in the sidebar" loading="lazy">
-                    </div>
-                    <p>One copy puts three versions of the color on the clipboard. Paste its text value into code, paste the 32 × 32 PNG swatch into an image, or use the ClaFi HSL value in another ClaFi app. The PNG keeps the color’s opacity.</p>
-                </section>
-                <section class="panel" id="color-formats" role="tabpanel">
-                    <header class="panel-head"><h2>Color formats</h2></header>
-                    <div class="scene">
-                        <img src="shots/color-formats.png" alt="The Color dropdown in Settings listing 13 formats with the same sample color in each" loading="lazy">
-                    </div>
-                    <p>Open <strong>Settings → Color</strong> to choose the format WhatsClip recognizes in text and uses when copying a color. The dropdown shows the same sample in all 13 formats. The active format name stays beside it when the list is closed.</p>
+                    <p>For a value in code, select its format in <strong>Settings → Color</strong> and copy the value. For a screen pixel, copy a screenshot, then right-click the pixel in Picture preview and choose <strong>Copy</strong>. In Color preview, adjust the sliders and select the output format beside <strong>Copy</strong>. Copy the result and paste it into your code. Here, <strong>CSS with alpha</strong> writes 80% opacity as <code>CC</code>.</p>
                 </section>
             </div>
         </div>
