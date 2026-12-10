@@ -51,12 +51,17 @@ Several windows in one scene - the layout class places them in order:
 | `dark-mode` | `pair` | the same clipboard in light and in dark |
 | `any-scale` | `scale` | the same clipboard at a small and at a large scale |
 | `themes` | `trio` | three different ClaFi themes |
+| `sidebar-width` | `pair` | the same clipboard with the format list narrowed and widened |
 | `as-text` | single | a private or HTML format read as text, its encoding shown |
 | `syntax` | single | code copied from an editor, coloured, the language picker in view |
 | `exotic-languages` | single | text in several scripts - Arabic, Devanagari, Thai, CJK |
 | `picture-and-text` | single | a clipboard holding both - the two preview tabs at the top of the strip |
 | `pixels` | single | a picture zoomed in, one pixel picked, its colour read out |
 | `alpha-channel` | single | a translucent picture over the checkerboard |
+| `edit-pixel-color` | single | Edit color open over a pixel in Picture preview |
+| `color-preview` | single | a color recognized from CSS text, with the sliders and live value |
+| `copy-color` | single | the copied PNG swatch and the three available previews |
+| `color-formats` | single | the format list open in Settings with a sample for each format |
 
 ## The files
 
@@ -65,12 +70,17 @@ Several windows in one scene - the layout class places them in order:
 | `dark-mode-light.png`, `dark-mode-dark.png` | `dark-mode` |
 | `any-scale-small.png`, `any-scale-large.png` | `any-scale` |
 | `themes-1.png`, `themes-2.png`, `themes-3.png` | `themes`, back to front |
+| `sidebar-narrow.png`, `sidebar-wide.png` | `sidebar-width` |
 | `as-text.png` | `as-text` |
 | `syntax.png` | `syntax` |
 | `exotic-languages.png` | `exotic-languages` |
 | `picture-and-text.png` | `picture-and-text` |
 | `pixels.png` | `pixels` |
 | `alpha-channel.png` | `alpha-channel` |
+| `edit-pixel-color.png` | `edit-pixel-color` |
+| `color-preview.png` | `color-preview` |
+| `copy-color.png` | `copy-color` |
+| `color-formats.png` | `color-formats` |
 
 Images outside the first panel carry `loading="lazy"`, so a visitor fetches a panel's windows when
 it is opened.

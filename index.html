@@ -56,14 +56,19 @@
                 <a role="tab" href="#dark-mode">Dark mode</a>
                 <a role="tab" href="#any-scale">Any scale</a>
                 <a role="tab" href="#themes">ClaFi themes</a>
+                <a role="tab" href="#sidebar-width">Resize the sidebar</a>
                 <div class="fb-group">Text</div>
                 <a role="tab" href="#as-text">Every format as text</a>
                 <a role="tab" href="#syntax">Syntax highlighting</a>
                 <a role="tab" href="#exotic-languages">Exotic languages</a>
-                <div class="fb-group">Pictures</div>
+                <div class="fb-group">Pictures &amp; Colors</div>
                 <a role="tab" href="#picture-and-text">Picture and text</a>
                 <a role="tab" href="#pixels">Pixel by pixel</a>
                 <a role="tab" href="#alpha-channel">Alpha channel</a>
+                <a role="tab" href="#edit-pixel-color">Edit a pixel color</a>
+                <a role="tab" href="#color-preview">Color preview</a>
+                <a role="tab" href="#copy-color">Copy a color</a>
+                <a role="tab" href="#color-formats">Color formats</a>
             </nav>
 
             <div class="fb-stage">
@@ -91,6 +96,14 @@
                         <img src="shots/themes-3.png" alt="And in a third" loading="lazy">
                     </div>
                     <p>WhatsClip wears any ClaFi theme. Make your own in <a data-themes href="https://github.com/clafi-fw/cpp/releases/tag/Themes-v0.1.0">Themes</a>.</p>
+                </section>
+                <section class="panel" id="sidebar-width" role="tabpanel">
+                    <header class="panel-head"><h2>Resize the sidebar</h2></header>
+                    <div class="scene pair">
+                        <img src="shots/sidebar-narrow.png" alt="The clipboard format list narrowed to leave more room for the picture" loading="lazy">
+                        <img src="shots/sidebar-wide.png" alt="The same clipboard with the sidebar widened to show the full format names" loading="lazy">
+                    </div>
+                    <p>Drag the right edge of the format list to change its width, or double-click the edge to fit the names. Turn on <strong>Save settings on this PC</strong> to keep that width the next time you open WhatsClip.</p>
                 </section>
                 <section class="panel" id="as-text" role="tabpanel">
                     <header class="panel-head"><h2>Every format as text</h2><span>In the encoding you choose</span></header>
@@ -125,7 +138,7 @@
                     <div class="scene">
                         <img src="shots/pixels.png" alt="A picture zoomed in to single pixels, the colour under the cursor read out" loading="lazy">
                     </div>
-                    <p>Zoom into a picture and point at a pixel to read its colour - as RGB hex, BGR hex, RGB decimal or CSS.</p>
+                    <p>Zoom in and select a pixel to read its color. Use the arrow beside the value to choose how the color is written.</p>
                 </section>
                 <section class="panel" id="alpha-channel" role="tabpanel">
                     <header class="panel-head"><h2>Alpha channel</h2><span>Transparency read right</span></header>
@@ -133,6 +146,34 @@
                         <img src="shots/alpha-channel.png" alt="A translucent picture over the checkerboard" loading="lazy">
                     </div>
                     <p>Pictures with an alpha channel keep their transparency.</p>
+                </section>
+                <section class="panel" id="edit-pixel-color" role="tabpanel">
+                    <header class="panel-head"><h2>Edit a pixel color</h2></header>
+                    <div class="scene">
+                        <img src="shots/edit-pixel-color.png" alt="The Edit color dialog open over a selected pixel in Picture preview" loading="lazy">
+                    </div>
+                    <p>Double-click a pixel in Picture preview to open <strong>Edit color</strong>. Adjust its color and opacity, then choose <strong>Copy</strong> to put the edited color on the clipboard.</p>
+                </section>
+                <section class="panel" id="color-preview" role="tabpanel">
+                    <header class="panel-head"><h2>Color preview</h2></header>
+                    <div class="scene">
+                        <img src="shots/color-preview.png" alt="Color preview showing a translucent teal swatch, four sliders, and its CSS value beside Copy" loading="lazy">
+                    </div>
+                    <p>Copy a color and open Color preview. WhatsClip reads ClaFi HSL first, then ClaFi RGB, then text in the selected format. The value beside <strong>Copy</strong> updates as you move the Hue, Saturation, Lightness, or Opacity slider.</p>
+                </section>
+                <section class="panel" id="copy-color" role="tabpanel">
+                    <header class="panel-head"><h2>Copy a color</h2></header>
+                    <div class="scene">
+                        <img src="shots/copy-color.png" alt="Picture preview showing the copied 32 by 32 pixel teal swatch, with Color and Text previews in the sidebar" loading="lazy">
+                    </div>
+                    <p>One copy puts three versions of the color on the clipboard. Paste its text value into code, paste the 32 × 32 PNG swatch into an image, or use the ClaFi HSL value in another ClaFi app. The PNG keeps the color’s opacity.</p>
+                </section>
+                <section class="panel" id="color-formats" role="tabpanel">
+                    <header class="panel-head"><h2>Color formats</h2></header>
+                    <div class="scene">
+                        <img src="shots/color-formats.png" alt="The Color dropdown in Settings listing 13 formats with the same sample color in each" loading="lazy">
+                    </div>
+                    <p>Open <strong>Settings → Color</strong> to choose the format WhatsClip recognizes in text and uses when copying a color. The dropdown shows the same sample in all 13 formats. The active format name stays beside it when the list is closed.</p>
                 </section>
             </div>
         </div>
