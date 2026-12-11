@@ -162,8 +162,10 @@
 
     addEventListener("hashchange", () => {
         const index = indexOfHash();
-        if (index >= 0)
+        if (index >= 0) {
             select(index, false);
+            panels[index].scrollIntoView();
+        }
     });
 
     select(Math.max(indexOfHash(), 0), false);

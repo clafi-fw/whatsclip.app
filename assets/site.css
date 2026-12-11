@@ -9,6 +9,7 @@
     --muted: #646a7a;
     --line: #dde0e9;
     --accent: #4655d4;
+    --hero-rose: #a03569;
     --accent-ink: #ffffff;
     --spot: #d4691a;
     --shadow: 0 1px 2px rgba(20, 24, 40, .06), 0 8px 28px rgba(20, 24, 40, .08);
@@ -24,6 +25,7 @@
         --muted: #979db0;
         --line: #2c2f3a;
         --accent: #8e9bff;
+        --hero-rose: #ff9ac4;
         --accent-ink: #10121a;
         --spot: #f39a52;
         --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 30px rgba(0, 0, 0, .35);
@@ -89,6 +91,17 @@ h1 { font-size: 44px; line-height: 1.12; letter-spacing: -.02em; margin: 0 0 16p
 .hero { display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; padding: 22px 0 28px; }
 .hero h1 { font-size: 40px; margin-bottom: 10px; }
 .hero .lede { font-size: 18px; color: var(--muted); margin: 0; max-width: 36em; }
+.hero .color-accent { display: inline-block; max-width: 100%; color: var(--accent); font-weight: 600; }
+.hero .color-accent:hover, .hero .color-accent:focus-visible { text-decoration: underline var(--accent); }
+@media screen and (forced-colors: none) {
+    @supports (background-clip: text) {
+        .hero .color-accent {
+            background-image: linear-gradient(to right, var(--accent), var(--hero-rose));
+            background-clip: text;
+            color: transparent;
+        }
+    }
+}
 .hero .btns { flex-direction: column; align-items: stretch; }
 .hero .fine { margin-top: 12px; max-width: 21em; }
 
